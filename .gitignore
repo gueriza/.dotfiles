@@ -57,6 +57,14 @@ home/.local/share/pi/mcp-auth.json
 # pi extensions node_modules
 home/.pi/agent/extensions/**/node_modules/
 
+# app state / generated config
+home/.config/raycast/
+home/.config/metalterm/
+home/.config/micro/
+home/.config/zentty/
+home/.local/state/
+home/.local/share/
+
 
 !home/.pi/agent/tsconfig.json
 !home/.pi/agent/package.json
