@@ -5,7 +5,7 @@ theme = Cursor Dark
 auto-update-channel = tip
 
 # Shell integrations
-shell-integration = fish
+shell-integration = zsh
 quit-after-last-window-closed = true
 
 # Font family
@@ -16,7 +16,7 @@ font-style-bold = Bold
 font-style-bold-italic = Bold Italic
 
 # Font size
-font-size = 16
+font-size = 13
 
 # Opacity of split windows
 unfocused-split-opacity = 0.97  
