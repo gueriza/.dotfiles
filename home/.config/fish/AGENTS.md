@@ -16,9 +16,8 @@ fish/
 │   ├── git.fish        # Git abbreviations init
 │   ├── brew.fish       # Homebrew setup
 │   ├── vite-plus.fish  # Sources Vite+ env
-│   ├── starship.fish   # Starship prompt init
 │   ├── secrets.fish    # Env tokens (GITIGNORED)
-│   └── ...             # Tool-specific (bun, zoxide, rustup, orbstack)
+│   └── ...             # Tool-specific (bun, rustup, orbstack)
 ├── functions/          # Lazy-loaded functions (31 files)
 │   ├── __git.*.fish    # Internal git helpers (5 files)
 │   ├── gwip.fish       # WIP commit
