@@ -5,7 +5,7 @@ theme = Cursor Dark
 auto-update-channel = tip
 
 # Shell integrations
-shell-integration = zsh
+shell-integration = fish
 quit-after-last-window-closed = true
 
 # Font family
