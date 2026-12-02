@@ -45,12 +45,11 @@
 	gpgSign = true
 
 [user]
-	email = "dillon.mulroy@gmail.com"
-	name = "Dillon Mulroy"
-	signingKey = "~/.ssh/key.pub"
+	email = gueriza@users.noreply.github.com
+	name = Riza Yahya
+	signingkey = /Users/ry/.ssh/ghssh.pub
+	useConfigOnly = true
 
-[includeIf "gitdir:~/Code/work/"]
-	path = "~/.config/git/work_config"
 [credential "https://github.com"]
 	helper = 
 	helper = !/opt/homebrew/bin/gh auth git-credential
